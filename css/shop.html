@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boutique - SoleStyle</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/shop.css">
+</head>
+<body>
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">SoleStyle</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="shop.html">Boutique</a></li>
+                <li><a href="#about">À Propos</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="cart-icon">🛒 (3)</div>
+        </div>
+    </nav>
+
+    <!-- PAGE TITLE -->
+    <section class="page-title">
+        <h1>Notre Boutique</h1>
+        <p>Découvrez notre sélection complète de chaussures</p>
+    </section>
+
+    <!-- MAIN CONTENT -->
+    <div class="shop-container">
+        <!-- SIDEBAR FILTRE -->
+        <aside class="sidebar">
+            <div class="filter-section">
+                <h3>Catégories</h3>
+                <label class="filter-item">
+                    <input type="checkbox" checked> Chaussures Femmes (24)
+                </label>
+                <label class="filter-item">
+                    <input type="checkbox" checked> Chaussures Hommes (18)
+                </label>
+                <label class="filter-item">
+                    <input type="checkbox"> Enfants (12)
+                </label>
+            </div>
+
+            <div class="filter-section">
+                <h3>Gamme de Prix</h3>
+                <input type="range" min="0" max="300" value="300" class="price-range">
+                <p>0€ - 300€</p>
+            </div>
+
+            <div class="filter-section">
+                <h3>Taille</h3>
+                <div class="size-grid">
+                    <button class="size-btn">36</button>
+                    <button class="size-btn">37</button>
+                    <button class="size-btn">38</button>
+                    <button class="size-btn">39</button>
+                    <button class="size-btn">40</button>
+                    <button class="size-btn">41</button>
+                    <button class="size-btn">42</button>
+                    <button class="size-btn">43</button>
+                </div>
+            </div>
+
+            <div class="filter-section">
+                <h3>Couleurs</h3>
+                <div class="color-grid">
+                    <div class="color-option" style="background-color: #000000;" title="Noir"></div>
+                    <div class="color-option" style="background-color: #FFFFFF; border: 2px solid #ddd;" title="Blanc"></div>
+                    <div class="color-option" style="background-color: #FF0000;" title="Rouge"></div>
+                    <div class="color-option" style="background-color: #0000FF;" title="Bleu"></div>
+                    <div class="color-option" style="background-color: #FFC700;" title="Doré"></div>
+                    <div class="color-option" style="background-color: #FF69B4;" title="Rose"></div>
+                </div>
+            </div>
+
+            <button class="btn-primary" style="width: 100%;">Réinitialiser Filtres</button>
+        </aside>
+
+        <!-- PRODUITS -->
+        <main class="products-section">
+            <div class="shop-header">
+                <h2>FEMMES - 24 articles</h2>
+                <div class="sort-options">
+                    <label>Trier par:</label>
+                    <select>
+                        <option>Pertinence</option>
+                        <option>Prix: Bas à Haut</option>
+                        <option>Prix: Haut à Bas</option>
+                        <option>Nouveautés</option>
+                        <option>Meilleures Ventes</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="products-grid">
+                <!-- PRODUIT 1 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="image-placeholder">👠</div>
+                        <div class="badge">-20%</div>
+                        <div class="heart-icon">🤍</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Escarpins Élégants</h3>
+                        <p class="category">Talons Hauts</p>
+                        <div class="rating">⭐⭐⭐⭐⭐ (128)</div>
+                        <div class="price">
+                            <span class="old-price">89.99€</span>
+                            <span class="new-price">71.99€</span>
+                        </div>
+                        <div class="colors-preview">
+                            <span style="background-color: #000;"></span>
+                            <span style="background-color: #FF69B4;"></span>
+                            <span style="background-color: #FFD700;"></span>
+                        </div>
+                        <button class="btn-add-cart">Ajouter au Panier</button>
+                        <button class="btn-details">Voir Détails</button>
+                    </div>
+                </div>
+
+                <!-- PRODUIT 2 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="image-placeholder">👟</div>
+                        <div class="badge new">NEUF</div>
+                        <div class="heart-icon">🤍</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Baskets Sportives</h3>
+                        <p class="category">Confort</p>
+                        <div class="rating">⭐⭐⭐⭐ (85)</div>
+                        <div class="price">
+                            <span class="new-price">79.99€</span>
+                        </div>
+                        <div class="colors-preview">
+                            <span style="background-color: #FFFFFF; border: 1px solid #ddd;"></span>
+                            <span style="background-color: #000;"></span>
+                            <span style="background-color: #FF6B6B;"></span>
+                        </div>
+                        <button class="btn-add-cart">Ajouter au Panier</button>
+                        <button class="btn-details">Voir Détails</button>
+                    </div>
+                </div>
+
+                <!-- PRODUIT 3 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="image-placeholder">👞</div>
+                        <div class="heart-icon">🤍</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Bottines Classiques</h3>
+                        <p class="category">Casual</p>
+                        <div class="rating">⭐⭐⭐⭐⭐ (156)</div>
+                        <div class="price">
+                            <span class="new-price">119.99€</span>
+                        </div>
+                        <div class="colors-preview">
+                            <span style="background-color: #8B4513;"></span>
+                            <span style="background-color: #000;"></span>
+                            <span style="background-color: #A0522D;"></span>
+                        </div>
+                        <button class="btn-add-cart">Ajouter au Panier</button>
+                        <button class="btn-details">Voir Détails</button>
+                    </div>
+                </div>
+
+                <!-- PRODUIT 4 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="image-placeholder">👡</div>
+                        <div class="badge">-30%</div>
+                        <div class="heart-icon">🤍</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Sandales Plage</h3>
+                        <p class="category">Été</p>
+                        <div class="rating">⭐⭐⭐⭐ (92)</div>
+                        <div class="price">
+                            <span class="old-price">44.99€</span>
+                            <span class="new-price">31.49€</span>
+                        </div>
+                        <div class="colors-preview">
+                            <span style="background-color: #FFD700;"></span>
+                            <span style="background-color: #FF69B4;"></span>
+                            <span style="background-color: #87CEEB;"></span>
+                        </div>
+                        <button class="btn-add-cart">Ajouter au Panier</button>
+                        <button class="btn-details">Voir Détails</button>
+                    </div>
+                </div>
+
+                <!-- PRODUIT 5 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="image-placeholder">🥾</div>
+                        <div class="heart-icon">🤍</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Bottes de Rando</h3>
+                        <p class="category">Outdoor</p>
+                        <div class="rating">⭐⭐⭐⭐⭐ (67)</div>
+                        <div class="price">
+                            <span class="new-price">149.99€</span>
+                        </div>
+                        <div class="colors-preview">
+                            <span style="background-color: #8B4513;"></span>
+                            <span style="background-color: #000;"></span>
+                        </div>
+                        <button class="btn-add-cart">Ajouter au Panier</button>
+                        <button class="btn-details">Voir Détails</button>
+                    </div>
+                </div>
+
+                <!-- PRODUIT 6 -->
+                <div class="product-card">
+                    <div class="product-image">
+                        <div class="image-placeholder">👞</div>
+                        <div class="badge new">NEUF</div>
+                        <div class="heart-icon">🤍</div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Mocassins Confort</h3>
+                        <p class="category">Décontracté</p>
+                        <div class="rating">⭐⭐⭐⭐⭐ (204)</div>
+                        <div class="price">
+                            <span class="new-price">89.99€</span>
+                        </div>
+                        <div class="colors-preview">
+                            <span style="background-color: #000;"></span>
+                            <span style="background-color: #8B4513;"></span>
+                            <span style="background-color: #FFFFFF; border: 1px solid #ddd;"></span>
+                        </div>
+                        <button class="btn-add-cart">Ajouter au Panier</button>
+                        <button class="btn-details">Voir Détails</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PAGINATION -->
+            <div class="pagination">
+                <button class="page-btn">← Précédent</button>
+                <button class="page-btn active">1</button>
+                <button class="page-btn">2</button>
+                <button class="page-btn">3</button>
+                <button class="page-btn">Suivant →</button>
+            </div>
+        </main>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>À Propos</h4>
+                    <ul>
+                        <li><a href="#">Qui sommes-nous ?</a></li>
+                        <li><a href="#">Notre Histoire</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Service Client</h4>
+                    <ul>
+                        <li><a href="#">Contactez-nous</a></li>
+                        <li><a href="#">FAQ</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

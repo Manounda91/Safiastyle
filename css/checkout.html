@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paiement et Livraison - SoleStyle</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/checkout.css">
+</head>
+<body>
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">SoleStyle</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="shop.html">Boutique</a></li>
+            </ul>
+            <div class="cart-icon">🛒</div>
+        </div>
+    </nav>
+
+    <!-- PROGRESS BAR -->
+    <div class="progress-section">
+        <div class="container">
+            <div class="progress-bar">
+                <div class="step active">
+                    <div class="step-number">1</div>
+                    <p>Panier</p>
+                </div>
+                <div class="step-line active"></div>
+                <div class="step active">
+                    <div class="step-number">2</div>
+                    <p>Livraison</p>
+                </div>
+                <div class="step-line"></div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <p>Paiement</p>
+                </div>
+                <div class="step-line"></div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <p>Confirmation</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- MAIN CHECKOUT -->
+    <div class="checkout-container">
+        <div class="container">
+            <div class="checkout-content">
+                <!-- FORMULAIRE LIVRAISON -->
+                <div class="checkout-form">
+                    <h2>Adresse de Livraison</h2>
+
+                    <form class="delivery-form">
+                        <!-- INFORMATIONS PERSONNELLES -->
+                        <fieldset>
+                            <legend>Informations Personnelles</legend>
+                            
+                            <div class="form-group">
+                                <label for="civilite">Civilité *</label>
+                                <select id="civilite" required>
+                                    <option value="">-- Sélectionner --</option>
+                                    <option value="mme">Madame</option>
+                                    <option value="mr">Monsieur</option>
+                                    <option value="autre">Autre</option>
+                                </select>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="prenom">Prénom *</label>
+                                    <input type="text" id="prenom" name="prenom" required placeholder="Jean">
+                                </div>
+                                <div class="form-group">
+                                    <label for="nom">Nom *</label>
+                                    <input type="text" id="nom" name="nom" required placeholder="Dupont">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="email" required placeholder="jean.dupont@email.com">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="telephone">Téléphone *</label>
+                                <input type="tel" id="telephone" name="telephone" required placeholder="+33 6 XX XX XX XX">
+                            </div>
+                        </fieldset>
+
+                        <!-- ADRESSE DE LIVRAISON -->
+                        <fieldset>
+                            <legend>Adresse de Livraison</legend>
+
+                            <div class="form-group">
+                                <label for="adresse">Adresse *</label>
+                                <input type="text" id="adresse" name="adresse" required placeholder="123 Rue de la Paix">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="complement">Complément d'adresse (optionnel)</label>
+                                <input type="text" id="complement" name="complement" placeholder="Appartement, bâtiment...">
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="codepostal">Code Postal *</label>
+                                    <input type="text" id="codepostal" name="codepostal" required placeholder="75001">
+                                </div>
+                                <div class="form-group">
+                                    <label for="ville">Ville *</label>
+                                    <input type="text" id="ville" name="ville" required placeholder="Paris">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="pays">Pays *</label>
+                                <select id="pays" required>
+                                    <option value="">-- Sélectionner --</option>
+                                    <option value="fr" selected>France</option>
+                                    <option value="be">Belgique</option>
+                                    <option value="ch">Suisse</option>
+                                    <option value="ca">Canada</option>
+                                    <option value="lu">Luxembourg</option>
+                                </select>
+                            </div>
+                        </fieldset>
+
+                        <!-- LIVRAISON -->
+                        <fieldset>
+                            <legend>Mode de Livraison</legend>
+
+                            <div class="shipping-options">
+                                <label class="shipping-option">
+                                    <input type="radio" name="shipping" value="standard" checked>
+                                    <div class="shipping-info">
+                                        <h4>📦 Livraison Standard</h4>
+                                        <p>5-7 jours ouvrables</p>
+                                    </div>
+                                    <span class="price">Gratuit</span>
+                                </label>
+
+                                <label class="shipping-option">
+                                    <input type="radio" name="shipping" value="express">
+                                    <div class="shipping-info">
+                                        <h4>⚡ Livraison Express</h4>
+                                        <p>2-3 jours ouvrables</p>
+                                    </div>
+                                    <span class="price">9.99€</span>
+                                </label>
+
+                                <label class="shipping-option">
+                                    <input type="radio" name="shipping" value="relais">
+                                    <div class="shipping-info">
+                                        <h4>🏪 Point Relais</h4>
+                                        <p>3-5 jours - Retrait à l'adresse de votre choix</p>
+                                    </div>
+                                    <span class="price">4.99€</span>
+                                </label>
+                            </div>
+                        </fieldset>
+
+                        <!-- MESSAGES SPÉCIAUX -->
+                        <fieldset>
+                            <legend>Messages Spéciaux (Optionnel)</legend>
+                            <div class="form-group">
+                                <label for="message">Instructions de livraison</label>
+                                <textarea id="message" name="message" rows="4" placeholder="Laissez un message pour le livreur, instructions d'accès, etc..."></textarea>
+                            </div>
+                        </fieldset>
+
+                        <!-- CHECKBOX -->
+                        <div class="checkbox-group">
+                            <label>
+                                <input type="checkbox" required>
+                                J'accepte les conditions générales de vente
+                            </label>
+                            <label>
+                                <input type="checkbox">
+                                Je souhaite recevoir les offres spéciales par email
+                            </label>
+                        </div>
+
+                        <button type="submit" class="btn-submit">Continuer vers le Paiement</button>
+                    </form>
+                </div>
+
+                <!-- RÉSUMÉ DE COMMANDE -->
+                <aside class="order-summary">
+                    <h3>Résumé de Commande</h3>
+
+                    <div class="order-items">
+                        <div class="order-item">
+                            <div class="item-image">👠</div>
+                            <div class="item-details">
+                                <h4>Escarpins Élégants</h4>
+                                <p>Noir - Taille 38</p>
+                                <p>Quantité: 1</p>
+                            </div>
+                            <span class="item-price">71.99€</span>
+                        </div>
+
+                        <div class="order-item">
+                            <div class="item-image">👟</div>
+                            <div class="item-details">
+                                <h4>Baskets Sportives</h4>
+                                <p>Blanc/Noir - Taille 40</p>
+                                <p>Quantité: 2</p>
+                            </div>
+                            <span class="item-price">159.98€</span>
+                        </div>
+
+                        <div class="order-item">
+                            <div class="item-image">👡</div>
+                            <div class="item-details">
+                                <h4>Sandales Plage</h4>
+                                <p>Doré - Taille 37</p>
+                                <p>Quantité: 1</p>
+                            </div>
+                            <span class="item-price">31.49€</span>
+                        </div>
+                    </div>
+
+                    <div class="order-pricing">
+                        <div class="pricing-row">
+                            <span>Sous-total</span>
+                            <span>263.46€</span>
+                        </div>
+                        <div class="pricing-row">
+                            <span>Livraison</span>
+                            <span id="shipping-price">Gratuit</span>
+                        </div>
+                        <div class="pricing-row">
+                            <span>Réduction Code: WELCOME10</span>
+                            <span>-26.35€</span>
+                        </div>
+                        <div class="pricing-divider"></div>
+                        <div class="pricing-row total">
+                            <span>Total</span>
+                            <span>237.11€</span>
+                        </div>
+                    </div>
+
+                    <div class="promo-code">
+                        <input type="text" placeholder="Code de réduction" value="WELCOME10">
+                        <button type="button">Appliquer</button>
+                    </div>
+
+                    <div class="security-badge">
+                        🔒 Paiement 100% Sécurisé
+                    </div>
+                </aside>
+            </div>
+        </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 SoleStyle. Tous droits réservés.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Gestion des options de livraison
+        const shippingOptions = document.querySelectorAll('input[name="shipping"]');
+        const shippingPrice = document.getElementById('shipping-price');
+
+        shippingOptions.forEach(option => {
+            option.addEventListener('change', function() {
+                if (this.value === 'standard') {
+                    shippingPrice.textContent = 'Gratuit';
+                } else if (this.value === 'express') {
+                    shippingPrice.textContent = '9.99€';
+                } else if (this.value === 'relais') {
+                    shippingPrice.textContent = '4.99€';
+                }
+            });
+        });
+
+        // Gestion de la soumission du formulaire
+        const form = document.querySelector('.delivery-form');
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Merci ! Votre commande a été soumise. Vous serez redirigé vers le paiement.');
+        });
+    </script>
+</body>
+</html>
